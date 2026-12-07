@@ -1,0 +1,31 @@
+{
+  "title": "EFNN: Obsolete Knowledge in Continual Learning with Pre-trained Models — benchmarks, harness, pre-registrations and per-seed results",
+  "description": "<p>Benchmarks, calibrated experimental harness, pre-registered analysis plans and complete per-seed results for the study <em>\"What to Forget Depends on What You Are Told: Obsolete Knowledge in Continual Learning with Pre-trained Models.\"</em></p><p>Four continual-learning streams in which stored knowledge becomes obsolete inside the stream (relabeling, taxonomy refinement, category withdrawal, and a control in which nothing is obsolete), each with a retrained reference that never learned the obsolete associations. Includes the Colab notebooks for every experiment stage, the per-seed result files behind every table, the pre-registrations with their amendments and outcomes including a hypothesis that failed, the full protocol-deviation log, and a notebook that regenerates every reported table, interval and p-value from the released files without retraining.</p>",
+  "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Alhawarat, Mohammad",
+      "affiliation": "Al-Ahliyya Amman University, Faculty of Information Technology",
+      "orcid": "0000-0002-2608-6573"
+    }
+  ],
+  "keywords": [
+    "continual learning",
+    "catastrophic forgetting",
+    "machine unlearning",
+    "concept drift",
+    "knowledge maintenance",
+    "obsolete knowledge",
+    "evaluation methodology",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/malhawarat/EFNN",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

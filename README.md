@@ -153,6 +153,9 @@ A single A100 completes a training run in roughly 280 s; an L4 takes about 1170 
 
 See `CITATION.cff`. The manuscript is under review; this file will be updated on acceptance.
 
+An archived snapshot of this repository is deposited on Zenodo with a citable DOI; `.zenodo.json`
+carries the deposit metadata.
+
 ## License
 
 MIT, see `LICENSE`.
