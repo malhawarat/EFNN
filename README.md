@@ -44,6 +44,14 @@ A published method (GS-LoRA at a fixed sparsity weight) is **preferable to the c
 study pre-registered** on accuracy and retention, in six seeds of six. That is reported as the
 outcome rather than buried.
 
+The learned feature gate that motivated the project **contributes nothing**. The published
+ablations compared arms that differed in their replay coefficient as well as in the gate, so the
+comparison was repeated at a matched coefficient under a hypothesis fixed in advance: at six seeds
+the effect is ΔSPDT = −0.0003 [−0.018, +0.017], p = 0.94, with no movement in any other metric.
+A two-seed screen had pointed the other way (+0.022 in both seeds); that was noise, and it is the
+clearest illustration here of why the two-seed comparisons in `s4_curation_screen.csv` carry no
+tests and should not be read as established.
+
 ---
 
 ## Repository layout
@@ -70,6 +78,7 @@ holds the shared harness (cells 2–11) that the later notebooks reuse.
 | `EFNN_S5_Retirement.ipynb` | Withdrawal stream, pre-registered confirmatory test | `s5_retire_*.csv` |
 | `EFNN_R09_Adapter_Probe.ipynb` | Decision-level probe | — |
 | `EFNN_R15_Margin_Sweep.ipynb` | Forgetting-coefficient sweep | — |
+| `EFNN_S6_Gate_Matched.ipynb` | Gate ablation at a matched replay coefficient, pre-registered, 6 seeds | `s6_gate_matched.csv` |
 | `Reproduce_Tables.ipynb` | Regenerates every table in Section 6 from `results/`, no training | — |
 
 Run `Reproduce_Tables.ipynb` first if you only want to check the numbers: it needs no GPU and no

@@ -14,6 +14,7 @@ in Section 6 from this directory without training anything.
 | `s5_retire_screen.csv` | Withdrawal stream, screening | 2 |
 | `s5_retire_pilot.csv` | Withdrawal stream, before the seed-count amendment | 6 |
 | `s5_retire_pilot10.csv` | Withdrawal stream, confirmatory run | 10 |
+| `s6_gate_matched.csv` | Gate at a matched replay coefficient, pre-registered | 6 |
 
 `s5_retire_pilot.csv` is superseded by `s5_retire_pilot10.csv` and kept only so the seed-count
 amendment recorded in `../docs/PREREGISTRATION.md` can be checked. The pre-registered plan as first
