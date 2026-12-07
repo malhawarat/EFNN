@@ -1,0 +1,16 @@
+> Analysis plans fixed before the runs, with the outcome of each hypothesis.
+> H2 of the withdrawal family **failed**; it is reported here as it is in the paper.
+
+## The Main Confirmatory Family
+
+The confirmatory family, as pre-registered, is RW+BF+G against the strongest baseline on SPDT on each drift stream (CIFAR-100 drift, MNIST drift, and MNIST permutation), with the Holm–Bonferroni correction at α = 0.05 (Holm, 1979). The plan required the strongest baseline to be chosen on validation data, while our tuning selects hyperparameters on the control stream, where SPDT is undefined. We therefore compare RW+BF+G with every baseline and, for each stream, take the largest p-value over the baselines, which is conservative. All other comparisons, including those involving RW+BF, are exploratory and reported as effect sizes with intervals.
+
+# Pre-Registrations
+
+Because this stream was designed in response to the results of Section 6.10, we fixed its analysis before running it. What follows is the plan as written, followed by its outcome.
+
+**Family.** Three hypotheses, Holm-corrected across the three. **H1:** the forgetting index of RW+BF exceeds that of RW alone by at least 0.40, in every seed. **H2:** average accuracy is non-inferior to RW alone, the lower end of the 95% paired bootstrap interval lying above $-0.01$. **H3:** decay exceeds that of plain retention, in every seed. **Test.** Exact sign-flip over seeds, two-sided, with the paired bootstrap at 20,000 resamples for the interval in H2. **Decision rule.** The family holds only if all three hold after correction; any failure falsifies it, and we report the failure rather than reinterpreting the hypothesis.
+
+**Amendment, fixed before the confirmatory run and after the two-seed screen.** Seeds raised from six to ten. The plan as first written specified Holm correction over three tests at six seeds, where the smallest attainable sign-flip p-value is $2/2^6 = 0.0312$ and the Holm-corrected value for the first of three tests is $3 	imes 0.0312 = 0.0938$. The plan was therefore arithmetically unsatisfiable, and no result could have met it. Ten seeds give a floor of $2/2^{10} = 0.00195$ and a corrected floor of 0.00586. The family, the hypotheses, the test and the decision rule are unchanged; only the seed count is.
+
+**Outcome.** H1 holds, $+0.728$ $[+0.680, +0.773]$, at least 0.61 in each of ten seeds, corrected $p = 0.00586$. H3 holds, $+0.741$ $[+0.701, +0.779]$, at least 0.63 in every seed, corrected $p = 0.00586$. **H2 fails:** the accuracy difference against RW alone is $-0.007$ with a 95% interval of $[-0.016, -0.001]$ whose lower end falls below the pre-registered margin of $-0.01$, so non-inferiority is not established. We note for completeness that the same difference under the exact sign-flip test gives $p = 0.084$, so inferiority is not established either; the failure of H2 bounds the cost rather than demonstrating one. The family therefore does not hold. Section 6.11 reports this and draws the conclusion that follows from it, that where no replacement label exists an active forgetting term is necessary and is no longer demonstrably free. The two seeds of the screening run that motivated the stream are included in the ten; H1 and H3 hold without them (+0.720 and +0.732).

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "EFNN: Obsolete Knowledge in Continual Learning with Pre-trained Models"
+message: "If you use these benchmarks, the harness or the released results, please cite the accompanying paper."
+type: software
+authors:
+  - family-names: Alhawarat
+    given-names: Mohammad
+    orcid: "https://orcid.org/0000-0002-2608-6573"
+    affiliation: "Al-Ahliyya Amman University, Faculty of Information Technology"
+    email: m.hawarat@ammanu.edu.jo
+repository-code: "https://github.com/malhawarat/EFNN"
+license: MIT
+keywords:
+  - continual learning
+  - catastrophic forgetting
+  - obsolete knowledge
+  - knowledge maintenance
+  - concept drift
+  - machine unlearning
+  - evaluation methodology
+preferred-citation:
+  type: article
+  title: "What to Forget Depends on What You Are Told: Obsolete Knowledge in Continual Learning with Pre-trained Models"
+  authors:
+    - family-names: Alhawarat
+      given-names: Mohammad
+      orcid: "https://orcid.org/0000-0002-2608-6573"
+  year: 2026
+  notes: "Under review."
