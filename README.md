@@ -1,5 +1,7 @@
 # EFNN — Obsolete Knowledge in Continual Learning with Pre-trained Models
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24954670.svg)](https://doi.org/10.5281/zenodo.24954670)
+
 Benchmarks, calibrated harness, pre-registrations and complete per-seed results for the study
 **"What to Forget Depends on What You Are Told: Obsolete Knowledge in Continual Learning with Pre-trained Models."**
 
@@ -153,8 +155,9 @@ A single A100 completes a training run in roughly 280 s; an L4 takes about 1170 
 
 See `CITATION.cff`. The manuscript is under review; this file will be updated on acceptance.
 
-An archived snapshot of this repository is deposited on Zenodo with a citable DOI; `.zenodo.json`
-carries the deposit metadata.
+An archived snapshot of this repository is deposited on Zenodo with the citable DOI
+[10.5281/zenodo.24954670](https://doi.org/10.5281/zenodo.24954670). Cite that DOI when referring to
+the data and code; `.zenodo.json` carries the deposit metadata.
 
 ## License
 

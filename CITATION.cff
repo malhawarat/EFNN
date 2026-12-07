@@ -9,6 +9,7 @@ authors:
     affiliation: "Al-Ahliyya Amman University, Faculty of Information Technology"
     email: m.hawarat@ammanu.edu.jo
 repository-code: "https://github.com/malhawarat/EFNN"
+doi: 10.5281/zenodo.24954670
 license: MIT
 keywords:
   - continual learning
